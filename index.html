@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Video Download</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    background: #111827;
+    border: 1px solid #293449;
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 20px 70px #0008;
+}
+
+.logo {
+    text-align: center;
+    font-size: 13px;
+    color: #a5b4fc;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.video-box {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #000;
+    border: 1px solid #374151;
+}
+
+video {
+    width: 100%;
+    display: block;
+    max-height: 320px;
+}
+
+.info {
+    padding: 17px 0;
+}
+
+.info h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.info p {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.premium {
+    background: linear-gradient(110deg, #6366f1, #9333ea);
+    color: white;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    display: inline-block;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.download {
+    display: block;
+    width: 100%;
+    padding: 17px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #6366f1, #9333ea);
+    transition: .3s;
+}
+
+.download:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #6366f155;
+}
+
+.footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">PREMIUM MEDIA</div>
+
+    <h1>Exclusive Video</h1>
+
+    <p class="subtitle">
+        Your video is ready to download
+    </p>
+
+    <div class="video-box">
+        <video controls preload="metadata">
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+    </div>
+
+    <div class="info">
+        <span class="premium">✦ PREMIUM DOWNLOAD</span>
+
+        <h3>My Premium Video</h3>
+
+        <p>High Quality Video • MP4 Format</p>
+    </div>
+
+    <a class="download"
+       href="video.mp4"
+       download="Premium-Video.mp4">
+       ↓ DOWNLOAD PREMIUM VIDEO
+    </a>
+
+    <div class="footer">
+        Secure • Fast • Easy Download
+    </div>
+
+</div>
+
+</body>
+</html>
